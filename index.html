@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeighborEx — Помогай соседям, получай помощь взамен</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+</head>
+<body>
+
+  <!-- ======= HEADER ======= -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__icon">🏘️</span>
+        <span class="logo__text">NeighborEx</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <button class="theme-toggle" id="theme-toggle" aria-label="Тёмная тема">
+        <span class="ti">🌙</span>
+      </button>
+
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="#how-it-works" class="nav__link">Как работает</a></li>
+          <li><a href="#categories" class="nav__link">Категории</a></li>
+          <li><a href="#listings" class="nav__link">Объявления</a></li>
+          <li><a href="#" class="nav__link nav__link--outline">Войти</a></li>
+          <li><a href="#" class="nav__link nav__link--primary">Регистрация</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ======= HERO ======= -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <h1 class="hero__title">Помогай соседям —<br>получай помощь взамен</h1>
+        <p class="hero__subtitle">
+          Платформа взаимопомощи для жителей твоего района. Обменивайся услугами,
+          строй доверие и укрепляй сообщество — без денег и посредников.
+        </p>
+        <div class="hero__actions">
+          <a href="#listings" class="btn btn--white btn--large">Найти помощь</a>
+          <a href="#" class="btn btn--outline-white btn--large">Предложить услугу</a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <strong>500+</strong>
+            <span>соседей</span>
+          </div>
+          <div class="hero__stat-divider"></div>
+          <div class="hero__stat">
+            <strong>93</strong>
+            <span>объявления</span>
+          </div>
+          <div class="hero__stat-divider"></div>
+          <div class="hero__stat">
+            <strong>5</strong>
+            <span>категорий</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= HOW IT WORKS ======= -->
+    <section class="how-it-works" id="how-it-works">
+      <div class="container">
+        <h2 class="section-title">Как это работает</h2>
+        <p class="section-subtitle">Четыре простых шага до взаимопомощи</p>
+        <div class="steps">
+
+          <div class="step">
+            <div class="step__number">1</div>
+            <div class="step__icon">👤</div>
+            <h3 class="step__title">Зарегистрируйся</h3>
+            <p class="step__text">Создай профиль и стань частью сообщества соседей в своём районе</p>
+          </div>
+
+          <div class="step__connector"></div>
+
+          <div class="step">
+            <div class="step__number">2</div>
+            <div class="step__icon">📝</div>
+            <h3 class="step__title">Размести запрос или услугу</h3>
+            <p class="step__text">Опиши что нужно или что можешь предложить — займёт пару минут</p>
+          </div>
+
+          <div class="step__connector"></div>
+
+          <div class="step">
+            <div class="step__number">3</div>
+            <div class="step__icon">🔍</div>
+            <h3 class="step__title">Найди соседа</h3>
+            <p class="step__text">Просматривай объявления и откликайся на подходящие предложения</p>
+          </div>
+
+          <div class="step__connector"></div>
+
+          <div class="step">
+            <div class="step__number">4</div>
+            <div class="step__icon">🤝</div>
+            <h3 class="step__title">Договоритесь и помогите</h3>
+            <p class="step__text">Общайтесь в чате, договаривайтесь и помогайте друг другу</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= CATEGORIES ======= -->
+    <section class="categories" id="categories">
+      <div class="container">
+        <h2 class="section-title">Категории услуг</h2>
+        <p class="section-subtitle">Найди нужную помощь или предложи свои навыки</p>
+        <div class="categories__grid">
+
+          <a href="#" class="category-card">
+            <div class="category-card__icon">🔧</div>
+            <h3 class="category-card__title">Ремонт</h3>
+            <span class="category-card__count">24 объявления</span>
+          </a>
+
+          <a href="#" class="category-card">
+            <div class="category-card__icon">📚</div>
+            <h3 class="category-card__title">Помощь с учёбой</h3>
+            <span class="category-card__count">18 объявлений</span>
+          </a>
+
+          <a href="#" class="category-card">
+            <div class="category-card__icon">🚗</div>
+            <h3 class="category-card__title">Перевозки</h3>
+            <span class="category-card__count">11 объявлений</span>
+          </a>
+
+          <a href="#" class="category-card">
+            <div class="category-card__icon">🐾</div>
+            <h3 class="category-card__title">Уход за животными</h3>
+            <span class="category-card__count">9 объявлений</span>
+          </a>
+
+          <a href="#" class="category-card">
+            <div class="category-card__icon">✨</div>
+            <h3 class="category-card__title">Другое</h3>
+            <span class="category-card__count">31 объявление</span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= LISTINGS ======= -->
+    <section class="listings" id="listings">
+      <div class="container">
+        <h2 class="section-title">Примеры объявлений</h2>
+        <p class="section-subtitle">Посмотри, чем соседи помогают друг другу прямо сейчас</p>
+
+        <div class="listings__grid">
+
+          <article class="listing-card">
+            <span class="listing-card__badge listing-card__badge--offer">Предлагаю</span>
+            <h3 class="listing-card__title">Помогу починить кран или смеситель</h3>
+            <p class="listing-card__desc">
+              Есть опыт сантехнических работ, помогу бесплатно — в обмен на домашнюю
+              выпечку или помощь с огородом.
+            </p>
+            <div class="listing-card__meta">
+              <span class="listing-card__author">
+                <span class="avatar avatar--sm">А</span>
+                Алексей
+              </span>
+              <span class="listing-card__location">📍 ул. Садовая</span>
+            </div>
+            <div class="listing-card__footer">
+              <span class="listing-card__category">🔧 Ремонт</span>
+              <a href="#" class="btn btn--primary btn--sm">Откликнуться</a>
+            </div>
+          </article>
+
+          <article class="listing-card">
+            <span class="listing-card__badge listing-card__badge--request">Ищу</span>
+            <h3 class="listing-card__title">Нужна помощь с математикой для 9-го класса</h3>
+            <p class="listing-card__desc">
+              Ищу репетитора по алгебре и геометрии, готова помочь с уборкой или
+              готовкой в обмен.
+            </p>
+            <div class="listing-card__meta">
+              <span class="listing-card__author">
+                <span class="avatar avatar--sm">М</span>
+                Мария
+              </span>
+              <span class="listing-card__location">📍 пр. Ленина, 12</span>
+            </div>
+            <div class="listing-card__footer">
+              <span class="listing-card__category">📚 Учёба</span>
+              <a href="#" class="btn btn--primary btn--sm">Откликнуться</a>
+            </div>
+          </article>
+
+          <article class="listing-card">
+            <span class="listing-card__badge listing-card__badge--offer">Предлагаю</span>
+            <h3 class="listing-card__title">Выгуляю собаку пока вы на работе</h3>
+            <p class="listing-card__desc">
+              Люблю животных, выгуляю вашего питомца ежедневно. Готов в обмен на
+              помощь с мелким ремонтом или уборкой.
+            </p>
+            <div class="listing-card__meta">
+              <span class="listing-card__author">
+                <span class="avatar avatar--sm">И</span>
+                Иван
+              </span>
+              <span class="listing-card__location">📍 ул. Берёзовая, 5</span>
+            </div>
+            <div class="listing-card__footer">
+              <span class="listing-card__category">🐾 Животные</span>
+              <a href="#" class="btn btn--primary btn--sm">Откликнуться</a>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="listings__more">
+          <a href="#" class="btn btn--outline btn--large">Смотреть все объявления</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= WHY IT MATTERS ======= -->
+    <section class="why-matters">
+      <div class="container">
+        <h2 class="section-title">Почему это важно</h2>
+        <p class="section-subtitle">Доверие усиливает сотрудничество и снижает социальные барьеры</p>
+        <div class="benefits">
+
+          <div class="benefit-card">
+            <div class="benefit-card__icon">🏘️</div>
+            <h3 class="benefit-card__title">Укрепляет сообщество</h3>
+            <p class="benefit-card__text">
+              Соседи узнают друг друга, возникает доверие и ощущение принадлежности к месту.
+            </p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-card__icon">💰</div>
+            <h3 class="benefit-card__title">Помогает экономить</h3>
+            <p class="benefit-card__text">
+              Обмен услугами вместо денег — реальная экономия без потери качества помощи.
+            </p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-card__icon">🤲</div>
+            <h3 class="benefit-card__title">Развивает взаимопомощь</h3>
+            <p class="benefit-card__text">
+              Каждый вклад возвращается: ты помог соседу — сосед поможет тебе.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= TESTIMONIALS ======= -->
+    <section class="testimonials">
+      <div class="container">
+        <h2 class="section-title">Что говорят соседи</h2>
+        <p class="section-subtitle">Реальные истории из нашего сообщества</p>
+        <div class="testimonials__grid">
+
+          <blockquote class="testimonial-card">
+            <p class="testimonial-card__text">
+              «Попросил помощи с переноской мебели — за час нашёл троих добровольцев
+              из соседних домов. Теперь и сам стараюсь откликаться.»
+            </p>
+            <footer class="testimonial-card__author">
+              <span class="avatar">С</span>
+              <div>
+                <strong>Сергей К.</strong>
+                <span>ул. Цветочная</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p class="testimonial-card__text">
+              «Нашла репетитора для дочки прямо в нашем дворе. Платить не пришлось —
+              я взамен помогла с огородом. Очень удобно!»
+            </p>
+            <footer class="testimonial-card__author">
+              <span class="avatar">Е</span>
+              <div>
+                <strong>Елена М.</strong>
+                <span>пр. Мира, 7</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p class="testimonial-card__text">
+              «Предложил помочь с ремонтом — получил домашние пироги и новых друзей.
+              Теперь наш подъезд — настоящая команда.»
+            </p>
+            <footer class="testimonial-card__author">
+              <span class="avatar">Д</span>
+              <div>
+                <strong>Дмитрий В.</strong>
+                <span>ул. Лесная, 3</span>
+              </div>
+            </footer>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= FINAL CTA ======= -->
+    <section class="cta-section">
+      <div class="container cta-section__inner">
+        <h2 class="cta-section__title">Присоединяйся к сообществу</h2>
+        <p class="cta-section__subtitle">
+          Уже более 500 соседей помогают друг другу в нашем городе — стань одним из них
+        </p>
+        <a href="#" class="btn btn--white btn--large">Зарегистрироваться бесплатно</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+
+      <div class="footer__brand">
+        <a href="#" class="logo">
+          <span class="logo__icon">🏘️</span>
+          <span class="logo__text">NeighborEx</span>
+        </a>
+        <p>Платформа взаимопомощи для жителей твоего района</p>
+      </div>
+
+      <nav class="footer__nav">
+        <div class="footer__col">
+          <h4>Платформа</h4>
+          <ul>
+            <li><a href="#">Каталог услуг</a></li>
+            <li><a href="#">Создать объявление</a></li>
+            <li><a href="#">Как работает</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Аккаунт</h4>
+          <ul>
+            <li><a href="#">Регистрация</a></li>
+            <li><a href="#">Войти</a></li>
+            <li><a href="#">Мой профиль</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>О проекте</h4>
+          <ul>
+            <li><a href="#">О нас</a></li>
+            <li><a href="#">Контакты</a></li>
+            <li><a href="#">Поддержка</a></li>
+          </ul>
+        </div>
+      </nav>
+
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>© 2024 Neighborhood Exchange. Помогаем соседям помогать друг другу.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
